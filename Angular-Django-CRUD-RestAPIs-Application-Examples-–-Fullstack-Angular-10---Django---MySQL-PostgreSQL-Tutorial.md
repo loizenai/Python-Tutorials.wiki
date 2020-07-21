@@ -6,8 +6,7 @@ Django is a Python-based free and open-source web framework that follows the mod
 
 ##  Architecture – Angular Django CRUD Application
 
-
-[Overall Architecture – Angular Django RestAPIs FullStack Integration](https://loizenai.com/wp-content/uploads/2020/07/Overall-Architecture-Angular-Django-RestAPIs-FullStack-Integration.png)
+![Overall Architecture – Angular Django RestAPIs FullStack Integration](https://loizenai.com/wp-content/uploads/2020/07/Overall-Architecture-Angular-Django-RestAPIs-FullStack-Integration.png)
 
 * We build the backend Python Django Application that provides RestAPIs for POST/GET/PUT/DELETE Customer entities and store them in MySQL/PostgreSQL database.
 * We implement the Angular CRUD Application that uses Angular HTTPClient to interact (call/receive requests) with Django backend’s RestAPIs and display corresponding page views in Browser
@@ -18,11 +17,11 @@ Django Application interacts with MySQL/PostgreSQL database via Model layers.
 The Views are simply Python functions that take web requests and return web responses.
 URLs are used to mapping each request with the corresponding views.
 
-[Django RestAPIs Workflow Architecture](https://loizenai.com/wp-content/uploads/2020/07/Django-RestAPIs-Workflow-Architecture.png)
+![Django RestAPIs Workflow Architecture](https://loizenai.com/wp-content/uploads/2020/07/Django-RestAPIs-Workflow-Architecture.png)
 
 ### Django Project Structure
 
-[Django Project Structure](https://loizenai.com/wp-content/uploads/2020/07/Django-Project-Structure.png)
+![Django Project Structure](https://loizenai.com/wp-content/uploads/2020/07/Django-Project-Structure.png)
 
 * djangoLoiZenAiRestAPIs is a main project folder
 * customers is an application folder
@@ -74,3 +73,5 @@ Angular CRUD Application defines 3 components, 2 services, 1 routers, and 2 data
 ![Goal 3 – Angular shows details of a Customer entity](https://loizenai.com/wp-content/uploads/2020/07/Angular-shows-details-of-a-Customer-entity.png)
 
 All Details the Tutorial and cleary coding, visit at: https://loizenai.com/angular-django-crud-restapis-application-examples-fullstack-angular-10-django-mysql-postgresql
+
+- Sourcecode: 
