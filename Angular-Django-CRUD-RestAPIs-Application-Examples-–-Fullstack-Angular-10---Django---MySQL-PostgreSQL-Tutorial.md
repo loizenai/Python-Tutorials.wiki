@@ -1,8 +1,11 @@
 ![Angular Django CRUD App](https://loizenai.com/wp-content/uploads/2020/07/Angular-Django-CRUD-Application-FullStack-Angular-10-Django-MySQL-databases.png)
 
+All Details the Tutorial and cleary coding, visit at: https://loizenai.com/angular-django-crud-restapis-application-examples-fullstack-angular-10-django-mysql-postgresql
+
 Django is a Python-based free and open-source web framework that follows the model-template-view architectural pattern. Angular is a TypeScript-based open-source web application framework led by the Angular Team at Google. In the tutorial, I introduce how to build a Angular Django CRUD RestAPIs Fullstack Project with POST/GET/PUT/DELETE requests with step by step coding examples.
 
 ##  Architecture – Angular Django CRUD Application
+
 
 [Overall Architecture – Angular Django RestAPIs FullStack Integration](https://loizenai.com/wp-content/uploads/2020/07/Overall-Architecture-Angular-Django-RestAPIs-FullStack-Integration.png)
 
