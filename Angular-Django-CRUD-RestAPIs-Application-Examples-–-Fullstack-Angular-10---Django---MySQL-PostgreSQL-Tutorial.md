@@ -1,4 +1,4 @@
-![Angular Django CRUD App](https://loizenai.com/wp-content/uploads/2020/07/Angular-Django-CRUD-Application-FullStack-Angular-10-Django-MySQL-databases.png)
+**![Angular Django CRUD App](https://loizenai.com/wp-content/uploads/2020/07/Angular-Django-CRUD-Application-FullStack-Angular-10-Django-MySQL-databases.png)**
 
 All Details the Tutorial and cleary coding, visit at: https://loizenai.com/angular-django-crud-restapis-application-examples-fullstack-angular-10-django-mysql-postgresql
 
